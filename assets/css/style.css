@@ -46,7 +46,7 @@ a:hover {
   border-bottom: 1px solid var(--line);
 }
 
-.mast .wrapper, nav, .brand, .contact, .intro {
+.mast .wrapper, nav, .brand, .contact {
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -92,16 +92,12 @@ main {
 
 .intro {
   padding: 12px 0 44px;
-  gap: 12px;
-}
-
-.intro img {
-  width: 48%;
-  height: auto;
+  text-align: center;
 }
 
 .intro p {
-  max-width: 390px;
+  max-width: 580px;
+  margin: 20px auto;
   font-size: 19px;
   line-height: 1.5;
 }
@@ -295,15 +291,7 @@ img, svg {
     padding-top: 24px;
   }
   .intro {
-    position: relative;
     padding: 14px 0 28px;
-  }
-  .intro img {
-    position: absolute;
-    right: -3%;
-    top: 34px;
-    width: 39%;
-    max-width: 180px;
   }
   .intro h1 {
     font-size: clamp(36px, 10.7vw, 64px);
