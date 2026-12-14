@@ -12,7 +12,7 @@ classes: wide
     <span class="label">Software engineer</span>
     <h1>Yashaswi<br>Makula<span>.</span></h1>
     <p>Full-stack development, distributed systems and cloud infrastructure.</p>
-    <a class="button" href="{{ '/posts/' | relative_url }}">Read my posts ↗</a>
+    <a class="button" href="{{ '/posts/' | relative_url }}">Read my posts</a>
   </div>
   <img src="{{ '/assets/images/night.svg' | relative_url }}" alt="Umbreon against a golden moon" width="440" height="360">
 </section>
@@ -20,7 +20,7 @@ classes: wide
   <span>Brooklyn, NYC</span>
   <a href="mailto:ym3144@nyu.edu">ym3144@nyu.edu</a>
   <a href="tel:+15169680854">+1 (516) 968 0854</a>
-  <a href="https://www.linkedin.com/in/yashaswi-makula/">LinkedIn ↗</a>
+  <a href="https://www.linkedin.com/in/yashaswi-makula/">LinkedIn</a>
 </div>
 
 ## Summary
