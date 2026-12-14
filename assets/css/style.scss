@@ -9,7 +9,7 @@ a {color:var(--gold); text-underline-offset:4px}
 a:hover {color:white}
 :focus-visible {outline:3px solid #ff667d; outline-offset:4px}
 .mast {border-bottom:1px solid var(--line)}
-.mast .wrapper,nav,.brand,.contact,.intro {display:flex; align-items:center; justify-content:space-between}
+.mast .wrapper,nav,.brand,.contact {display:flex; align-items:center; justify-content:space-between}
 .mast .wrapper {min-height:80px}
 .mast a {display:flex;align-items:center;min-height:44px;color:var(--white);text-decoration:none}
 .brand {font-weight:750;gap:12px;letter-spacing:-.5px}
@@ -17,9 +17,8 @@ a:hover {color:white}
 nav {gap:28px}
 .mast a:hover,nav a[aria-current] {color:var(--gold)}
 main {padding:42px 0 80px;min-height:70vh}
-.intro {padding:12px 0 44px;gap:12px}
-.intro img {width:48%; height:auto}
-.intro p {max-width:390px; font-size:19px;line-height:1.5}
+.intro {padding:12px 0 44px;text-align:center}
+.intro p {max-width:580px;margin:20px auto; font-size:19px;line-height:1.5}
 .label,.post-meta {font: bold 14px/1.6 monospace; letter-spacing:.1em;color:var(--gold);text-transform:uppercase}
 h1,h2,h3,strong {color:var(--white)}
 h1 {font-size:clamp(36px,5vw,60px);line-height:1.1;letter-spacing:-.045em}
@@ -57,8 +56,7 @@ img,svg {max-width:100%}
  .brand {gap:9px}
  .brand img {width:29px;height:29px}
  main {padding-top:24px}
- .intro {position:relative;padding:14px 0 28px}
- .intro img {position:absolute;right:-3%;top:34px;width:39%;max-width:180px}
+ .intro {padding:14px 0 28px}
  .intro h1 {font-size:clamp(36px,10.7vw,64px);margin:20px 0 24px}
  .label {font-size:12px}
  .intro p {font-size:16px;max-width:100%}

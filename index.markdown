@@ -10,11 +10,10 @@ classes: wide
 <section class="intro">
   <div>
     <span class="label">Software engineer</span>
-    <h1>Yashaswi<br>Makula<span>.</span></h1>
+    <h1>Yashaswi Makula<span>.</span></h1>
     <p>Full-stack development, distributed systems and cloud infrastructure.</p>
     <a class="button" href="{{ '/posts/' | relative_url }}">Read my posts</a>
   </div>
-  <img src="{{ '/assets/images/night.svg' | relative_url }}" alt="Umbreon against a golden moon" width="440" height="360">
 </section>
 <div class="contact">
   <span>Brooklyn, NYC</span>
