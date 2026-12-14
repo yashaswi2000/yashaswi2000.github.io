@@ -18,7 +18,6 @@ classes: wide
 <div class="contact">
   <span>Brooklyn, NYC</span>
   <a href="mailto:ym3144@nyu.edu">ym3144@nyu.edu</a>
-  <a href="tel:+15169680854">+1 (516) 968 0854</a>
   <a href="https://www.linkedin.com/in/yashaswi-makula/">LinkedIn</a>
 </div>
 
