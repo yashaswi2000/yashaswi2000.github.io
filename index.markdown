@@ -7,20 +7,27 @@ classes: wide
 ---
 
 
-+1 (516) 968 0854  |  [ym3144@nyu.edu](mailto:ym3144@nyu.edu) | Brooklyn, NYC | [LinkedIn](https://www.linkedin.com/in/yashaswi-makula/)
+<section class="intro">
+  <div>
+    <span class="label">Software engineer</span>
+    <h1>Yashaswi<br>Makula<span>.</span></h1>
+    <p>Full-stack development, distributed systems and cloud infrastructure.</p>
+    <a class="button" href="{{ '/posts/' | relative_url }}">Read my posts ↗</a>
+  </div>
+  <img src="{{ '/assets/images/night.svg' | relative_url }}" alt="Umbreon against a golden moon" width="440" height="360">
+</section>
+<div class="contact">
+  <span>Brooklyn, NYC</span>
+  <a href="mailto:ym3144@nyu.edu">ym3144@nyu.edu</a>
+  <a href="tel:+15169680854">+1 (516) 968 0854</a>
+  <a href="https://www.linkedin.com/in/yashaswi-makula/">LinkedIn ↗</a>
+</div>
 
-
-**SUMMARY**
-
----
+## Summary
 
 Masters in Computer Science with **3 Years** of experience in **Full Stack** development, demonstrating strong mentoring and leadership skills. Specialized in optimisation and scaling systems, proficiency in **Python, JavaScript, AWS, Django, Microservices** with exceptional analytical abilities and problem solving skills.
 
----
-
-**EDUCATION**  
-
----
+## Education
 
 **Master’s  in Computer Science, New York University,** NYC, USA	Aug 2023 \- May 2025
   - **Courses**: Database Systems, Distributed Systems, Data Structures and Algorithms, Big Data Intensive Computing.	CGPA: **4.0/4.0**
@@ -28,11 +35,7 @@ Masters in Computer Science with **3 Years** of experience in **Full Stack** dev
 **Bachelor’s, Indian Institute of Technology,** Ropar, PB, India Jul 2017 \- May 2021
   - **Courses**: Computer Networks, Software Engineering, Machine Learning, Computer Vision and Image Processing.	CGPA: 7.85/10.0 
 
----
-
-**SKILLS** 
-
----
+## Skills
 
 **Programming Languages:** C++, JavaScript, Python, Node.js,  Rust, PHP, HTML, CSS, TypeScript.  
 **Web Development:** REST APIs, React, Django, FastAPI, Express.js  
@@ -41,11 +44,7 @@ Masters in Computer Science with **3 Years** of experience in **Full Stack** dev
 **Software Practices & Principles:** Algorithms, Object-Oriented Programming, Design Patterns, Microservices.  
 **Tools & Methodologies**: Git, Jira, Agile methodologies, Docker, Kubernetes, Multithreading, MVC.
 
----
-
-**WORK EXPERIENCE** 
-
----
+## Work experience
 
 **Secure Systems Lab,** New York, USA	***Software Engineer Intern***	Jan 2023 \- May 2023
 
@@ -74,16 +73,6 @@ Masters in Computer Science with **3 Years** of experience in **Full Stack** dev
 
 	**Tech Stack:** Django, Python, Celery, MySQL, Sumologic, Backend Engineering 
 
----
+## Awards & achievements
 
-**AWARDS & ACHIEVEMENTS** 
-
----
-
-* Ranked in the **Top 0.1% of 1.2 million** students in the 2017 IIT JEE Advanced exam.  
-
----
-
-**PROJECTS** 
-
----
+* Ranked in the **Top 0.1% of 1.2 million** students in the 2017 IIT JEE Advanced exam.

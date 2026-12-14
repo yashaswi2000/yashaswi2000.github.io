@@ -4,15 +4,8 @@ title: About
 permalink: /about/
 ---
 
-This is the base Jekyll theme. You can find out more info about customizing your Jekyll theme, as well as basic Jekyll usage documentation at [jekyllrb.com](https://jekyllrb.com/)
+I'm Yashaswi Makula, a software engineer based in Brooklyn, NYC. I work on full-stack applications and enjoy figuring out how to make systems faster and easier to scale.
 
-You can find the source code for Minima at GitHub:
-[jekyll][jekyll-organization] /
-[minima](https://github.com/jekyll/minima)
+I studied computer science at New York University and earned my bachelor's degree at IIT Ropar.
 
-You can find the source code for Jekyll at GitHub:
-[jekyll][jekyll-organization] /
-[jekyll](https://github.com/jekyll/jekyll)
-
-
-[jekyll-organization]: https://github.com/jekyll
+[View my résumé](/) · [Read my posts](/posts/) · [Get in touch](mailto:ym3144@nyu.edu)
